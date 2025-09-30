@@ -1,0 +1,386 @@
+/* --- General Page Styles for New Pages --- */
+.page-main-content {
+  padding: 4rem 0;
+}
+.page-title {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+.page-title h1 {
+  font-family: var(--font-heading);
+  font-size: 2.8rem;
+  color: var(--primary-color);
+}
+.page-title p {
+  font-size: 1.1rem;
+  color: var(--text-color);
+}
+
+/* --- Add Property Form --- */
+.checkin-form-card {
+  background: var(--white-color);
+  border: 1px solid var(--light-gray);
+  padding: 2.5rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+.form-section {
+  padding-bottom: 2rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--light-gray);
+}
+.form-section:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+.form-section h3 {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  color: var(--primary-color);
+  margin-bottom: 1.5rem;
+}
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+.form-group {
+  margin-bottom: 1.5rem;
+}
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--text-color);
+}
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  padding: 0.9rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: var(--font-body);
+}
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 2px rgba(44, 62, 80, 0.1);
+}
+
+/* Image Upload Box */
+.image-upload-box {
+  border: 2px dashed #ccc;
+  border-radius: 8px;
+  text-align: center;
+  padding: 2rem;
+  cursor: pointer;
+  position: relative;
+  background-color: #f8f9fa;
+}
+.image-upload-box i {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+.image-upload-box p {
+  color: var(--text-color);
+}
+.image-upload-box span {
+  color: var(--secondary-color);
+  font-weight: 600;
+  text-decoration: underline;
+}
+.file-input {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+/* Custom Checkboxes for Amenities */
+.amenities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+.custom-checkbox {
+  display: block;
+  position: relative;
+  padding-left: 35px;
+  cursor: pointer;
+  font-size: 1rem;
+  user-select: none;
+}
+.custom-checkbox input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+.checkmark {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 25px;
+  width: 25px;
+  background-color: #eee;
+  border-radius: 5px;
+}
+.custom-checkbox:hover input ~ .checkmark {
+  background-color: #ccc;
+}
+.custom-checkbox input:checked ~ .checkmark {
+  background-color: var(--secondary-color);
+}
+.checkmark:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+.custom-checkbox input:checked ~ .checkmark:after {
+  display: block;
+}
+.custom-checkbox .checkmark:after {
+  left: 9px;
+  top: 5px;
+  width: 5px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 3px 3px 0;
+  transform: rotate(45deg);
+}
+.form-actions {
+  text-align: right;
+  margin-top: 2rem;
+}
+
+/* --- Property Detail Page Styles --- */
+.property-header {
+  margin-bottom: 2rem;
+}
+.property-header h1 {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+}
+.property-header p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* Gallery */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 10px;
+  margin-bottom: 3rem;
+}
+.main-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+}
+.thumbnail-images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.thumbnail-images img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.show-all-photos {
+  background: #333;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 5px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* Property Body */
+.property-body-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 3rem;
+  align-items: flex-start;
+  padding-bottom: 3rem;
+  border-bottom: 1px solid var(--light-gray);
+}
+.property-description h2 {
+  font-size: 1.8rem;
+  font-family: var(--font-heading);
+  margin-bottom: 1rem;
+}
+.property-description p {
+  line-height: 1.7;
+}
+
+.booking-card {
+  padding: 1.5rem;
+  position: sticky;
+  top: 100px;
+}
+.booking-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+.book-btn {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1.1rem;
+}
+
+/* Amenities Display */
+.display-section {
+  padding: 3rem 0;
+}
+.display-section h2 {
+  font-size: 1.8rem;
+  font-family: var(--font-heading);
+  margin-bottom: 1.5rem;
+}
+.display-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.display-item {
+  font-size: 1.1rem;
+}
+.display-item i {
+  width: 30px;
+  color: var(--primary-color);
+}
+
+/* ... (existing code in style_extended.css) ... */
+
+.booking-status-box {
+  text-align: center;
+  padding: 2rem;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+}
+.booking-status-box i {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+.booking-status-box h4 {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+.booking-status-box p {
+  margin: 0;
+  line-height: 1.6;
+}
+.status-pending {
+  background-color: #fff8e1;
+  color: #f57c00;
+  border: 1px solid #f57c00;
+}
+.status-approved {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+  border: 1px solid #2e7d32;
+}
+.unavailable-message {
+  background: #fce4ec;
+  color: #ad1457;
+  border: 1px solid #ad1457;
+}
+
+/* ... (existing code in style_extended.css) ... */
+
+/* --- Manage Properties Table Styles --- */
+.table-custom {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 1rem;
+  table-layout: fixed;
+}
+.table-custom thead th {
+  border: none;
+  color: #7f8c8d;
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  padding: 1rem 1.5rem;
+  text-align: left;
+}
+.table-custom tbody tr {
+  background: #fff;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+  border-radius: 12px;
+  transition: all 0.2s ease;
+}
+.table-custom tbody tr:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+.table-custom td {
+  vertical-align: middle;
+  padding: 1.25rem 1.5rem;
+  text-align: left;
+}
+.property-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+.action-btns .btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 1rem;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 4px;
+  text-decoration: none;
+}
+.badge-status {
+  padding: 0.5em 1em;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  display: inline-block;
+}
+.badge-approved {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+.badge-pending {
+  background-color: #fff8e1;
+  color: #f57c00;
+}
+.badge-rejected {
+  background-color: #fce4ec;
+  color: #ad1457;
+}
+.badge-available {
+  background-color: #e7f3ff;
+  color: #007bff;
+}
+.badge-unavailable {
+  background-color: #f8f9fa;
+  color: #6c757d;
+}
+.badge-restricted {
+  background-color: #fce4ec;
+  color: #ad1457;
+}

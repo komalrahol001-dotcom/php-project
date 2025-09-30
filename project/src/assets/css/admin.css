@@ -1,0 +1,118 @@
+/* --- Admin Panel General Styles --- */
+.admin-main-content {
+  padding: 2rem;
+}
+
+/* --- Admin Header Styles --- */
+.admin-header {
+  background-color: #343a40; /* Dark background */
+  padding: 0.5rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.admin-header .logo {
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.admin-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.admin-nav a {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  font-size: 1rem;
+  padding: 0.5rem 0;
+  transition: color 0.2s ease;
+}
+
+.admin-nav a:hover,
+.admin-nav a.active {
+  color: white;
+}
+
+/* --- Dashboard Cards --- */
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+.card.dashboard-card {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 2rem 1.5rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card.dashboard-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+.card .icon {
+  font-size: 2.5rem;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  margin-bottom: 1rem;
+}
+.card-info h3 {
+  margin: 0;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+.card-info p {
+  margin: 0;
+  color: #6c757d;
+}
+.card-users .icon {
+  background-color: #e7f3ff;
+  color: #007bff;
+}
+.card-properties .icon {
+  background-color: #eaf6f6;
+  color: #17a2b8;
+}
+.card-pending .icon {
+  background-color: #fff8e1;
+  color: #ffc107;
+}
+.card-bookings .icon {
+  background-color: #e8f5e9;
+  color: #28a745;
+}
+
+/* --- Table styles for Manage pages --- */
+.table th {
+  font-weight: 600;
+}
+.table td,
+.table th {
+  vertical-align: middle;
+}
+/* Yeh class image ki size ko theek karegi */
+.admin-table-img {
+  width: 80px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.badge {
+  font-size: 0.8rem;
+  padding: 0.5em 0.8em;
+}
